@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hike Time Calculator | Arlanexo</title><meta name="description" content="Estimate walking time from trail distance, total ascent and pace. Compare sample hikes in miles or kilometers.">
+<link rel="canonical" href="https://arlanexoai.com/"><link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script>
+<script defer src="./_assets/crypto-pay.js"></script>
+</head><body>
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="wrap bar"><a href="./"><img src="./_assets/brand-logo.svg" width="184" height="46" alt="Arlanexo"></a><button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav id="nav"><a href="explore.html">Trail library</a><a href="./#guide">How it works</a><a href="./#faq">FAQ</a><a href="about.html">About</a><a class="blue" href="./#plan"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 6h9a3 3 0 0 1 0 6H6a3 3 0 0 0 0 6h9"/></svg> Plan a hike</a></nav></div></header>
+<main id="content">
+<section id="plan"><div class="wrap hero"><form id="calc">
+<h1>Hike time calculator</h1>
+<div class="units"><button type="button" aria-pressed="true">Imperial</button><button type="button" aria-pressed="false">Metric</button></div>
+<label>Trail distance<span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 6h9a3 3 0 0 1 0 6H6a3 3 0 0 0 0 6h9"/></svg><input name="distance" type="number" step="any" min="0.01" max="10000" value="6.5" required><b>mi</b></span></label>
+<label>Elevation gain<span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 19 11 4l9 15H2Zm6-10 3 3 3-3M16 12l2-3 5 10h-3"/></svg><input name="gain" type="number" step="any" min="0" max="1000000" value="1200" required><b>ft</b></span></label>
+<label>Walking pace<span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 19a10 10 0 1 1 18 0H3ZM12 15l5-6M6 13h1m5-6v1"/></svg><select name="pace"><option value="2">Relaxed (2 mph)</option><option value="3" selected>Moderate (3 mph)</option><option value="4">Brisk (4 mph)</option></select></span></label>
+<button class="action"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 6v6l4 2"/></svg> Calculate hike time</button>
+<output aria-live="polite">Moving time only · Breaks excluded</output>
+</form></div></section>
+<section class="intro wrap"><h2>What is Arlanexo?</h2>
+<p>Arlanexo is a free hiking planner. Estimate how long a trail will take, compare routes,<br class="wide"> and find a hike that fits your day.</p>
+<div class="stats"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 6h9a3 3 0 0 1 0 6H6a3 3 0 0 0 0 6h9"/></svg> 10 sample trails</span><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 19a10 10 0 1 1 18 0H3ZM12 15l5-6M6 13h1m5-6v1"/></svg> 3 walking paces</span><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 19 11 4l9 15H2Zm6-10 3 3 3-3M16 12l2-3 5 10h-3"/></svg> 2 unit systems</span></div></section>
+<section id="guide"><div class="wrap"><h2>How it works</h2>
+<div class="tabs"><button aria-pressed="true">Distance</button><button aria-pressed="false">Elevation</button><button aria-pressed="false">Pace</button></div>
+<div class="split"><div aria-live="polite"><h3>Start with the full route</h3><p>Divide total trail distance by your flat-ground walking speed. At 3 mph, a 6.5-mile route starts at 2 hours and 10 minutes before you account for hills.</p><a href="explore.html">Browse sample trails →</a></div>
+<figure><img src="./_assets/profile0.svg" alt="Illustrative rolling trail profile"><figcaption>6.5 mi · 3 mph · 2 h 10 min on level ground</figcaption></figure></div></div></section>
+<section class="wrap compare"><h2>Which hike fits a three-hour window?</h2>
+<p>Imagine leaving the trailhead at 9 am with a ride home at noon. You walk at 3 mph and want 30 minutes for lunch. Here’s how two sample routes compare.</p>
+<div class="split"><div><h3>Granite Saddle</h3><p>At 6.5 miles, the pass takes 2 hours and 10 minutes on distance alone. Its 1,200 feet of climbing add 36 minutes. With lunch, you would finish at 12:16 pm and miss your ride.</p><a href="./#d=6.5&amp;g=1200">Try Granite Saddle →</a></div>
+<div><h3>Alder Creek</h3><p>The 5.1-mile riverside walk gains just 340 feet. Allow about 1 hour and 52 minutes for walking. After lunch you would return around 11:22 am, leaving 38 minutes before pickup.</p><a href="./#d=5.1&amp;g=340">Try Alder Creek →</a></div></div>
+<p>These figures assume steady progress on an easy surface. Mud, loose stone and a heavy pack can change your pace considerably. Adjust the inputs to reflect your own trips.</p></section>
+<section id="faq" class="reading"><h2>Frequently asked questions</h2><details><summary>Should I enter the one-way or round-trip distance?</summary><p>Enter the entire distance you intend to walk. For an out-and-back with a summit three miles from the trailhead, enter six miles. A loop usually lists the full distance already.</p></details><details><summary>How do I choose a pace?</summary><p>Use your typical walking speed on level ground with the same pack. If you have a recent track, divide its flat distance by moving time in hours. For a group, choose the pace of the slowest walker.</p></details><details><summary>What counts as elevation gain?</summary><p>Add up every uphill section, including climbs on the way back. If you climb 800 feet, descend 300 and climb another 200, your total gain is 1,000 feet.</p></details><details><summary>Does the estimate include breaks?</summary><p>The calculator gives moving time only. Add lunch, photo stops, route finding and any extra time you expect on technical descents before you decide when to leave.</p></details><details><summary>Can I save a calculation?</summary><p>After calculating, bookmark the page. The address holds the distance, gain, pace and units. Opening that link restores the result on another device.</p></details></section></main>
+<footer><div class="wrap foot"><div><a href="./"><img src="./_assets/brand-logo.svg" width="184" height="46" alt="Arlanexo"></a><p>Tools for a day on the trail.</p></div><div><strong>Planning</strong><a href="./#plan">Hike time calculator</a><a href="explore.html">Trail library</a></div><div><strong>Help</strong><a href="./#guide">How it works</a><a href="./#faq">FAQ</a></div><div><strong>Arlanexo</strong><a href="about.html">About us</a><a href="privacy.html">Privacy</a></div></div><div class="wrap copy">© 2027 Arlanexo · arlanexoai.com</div></footer>
+</body></html>
